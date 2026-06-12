@@ -1,0 +1,5 @@
+# Cloudflare Pages configuration
+# This site is a fully static Next.js export — no Workers runtime needed.
+name = "qdrodl-homepage"
+compatibility_date = "2026-06-11"
+pages_build_output_dir = "out"
